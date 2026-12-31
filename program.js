@@ -6,8 +6,8 @@ window.OFFICE_PROGRAMS = {
    "id": "maestro",
    "name": "Amateur Maestro",
    "sha256": [
-    "cc86c5d8172f855c16d3f134016921e8c78c1047e7141e4ef7f546574db46bed",
-    "83a3a082214e78b1eac3111cfc1bbf2588f9c1e6cec949e46cd10cf51d006d13"
+    "5889f4cf39ef86bff3954f390cb5e0917a86e4b0c5ef03a35c790777da5b85ff",
+    "cc86c5d8172f855c16d3f134016921e8c78c1047e7141e4ef7f546574db46bed"
    ]
   }
  ]
